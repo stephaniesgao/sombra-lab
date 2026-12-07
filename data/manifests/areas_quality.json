@@ -1,0 +1,42 @@
+{
+ "census_2022_radio": {
+  "suppressed_radios": 0,
+  "radios": 3820,
+  "population_total": 3095454
+ },
+ "buildings": {
+  "nht_unknown_with_satellite_estimate": 826,
+  "nht_unknown_without_estimate": 14,
+  "volumes": 1388000
+ },
+ "population": {
+  "radios_areal_fallback": 6,
+  "surface_total": 3095454
+ },
+ "trees": {
+  "street": 350658,
+  "park": 50467
+ },
+ "osm_city": {
+  "tiles": 16,
+  "walkable_ways": 59415,
+  "edges": 215033
+ },
+ "partners": {
+  "gcba_pharmacy_duplicates": 679,
+  "land_use_duplicates_of_osm_or_gcba": 1463,
+  "land_use_added": 4987,
+  "land_use_types": {
+   "MINIMERCADO": 1415,
+   "FERRETERIA": 969,
+   "SUPERMERCADO": 941,
+   "ALMACEN": 833,
+   "PINTURERIA": 402,
+   "FARMACIA Y PERFUMERIA": 394,
+   "SHOPPING": 19,
+   "HIPERMERCADO": 14
+  },
+  "osm": 4994,
+  "total": 10542
+ }
+}

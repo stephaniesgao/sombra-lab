@@ -1,0 +1,1317 @@
+{
+ "files": {
+  "tejido": {
+   "path": "data/raw/tejido/tejido.zip",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+   "bytes": 168706392,
+   "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
+   "server_last_modified": "Mon, 10 May 2021 16:30:42 GMT",
+   "downloaded": "2026-12-06T22:37:05+00:00",
+   "checked": "2026-12-06T22:37:05+00:00",
+   "status": "downloaded",
+   "extracted_to": "data/raw/tejido/unzipped"
+  },
+  "nht2017": {
+   "path": "data/raw/nht2017/NHT_2017.zip",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/NHT_2017.zip",
+   "bytes": 2959411,
+   "sha256": "8ae04b078dd09b172be4c706e54563ff2b3a7644c651540d0d4bb7cea1cf907a",
+   "server_last_modified": "Tue, 22 Dec 2020 15:38:04 GMT",
+   "downloaded": "2026-12-06T22:37:06+00:00",
+   "checked": "2026-12-06T22:37:06+00:00",
+   "status": "cached",
+   "extracted_to": "data/raw/nht2017/unzipped"
+  },
+  "barrios_populares": {
+   "path": "data/raw/barrios_populares/barrios_populares_poligono.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.geojson",
+   "bytes": 251678,
+   "sha256": "b26493c38ada0b30a998fa5afb6846cdd7f9cfd2ab731335a5217aadd774745e",
+   "server_last_modified": "Tue, 01 Dec 2026 12:43:46 GMT",
+   "downloaded": "2026-12-06T22:37:07+00:00",
+   "checked": "2026-12-06T22:37:07+00:00",
+   "status": "cached"
+  },
+  "barrios_populares_manzanas": {
+   "path": "data/raw/barrios_populares_manzanas/barrios_populares_manzanas.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.geojson",
+   "bytes": 1244340,
+   "sha256": "d89dd905997ac8106d89878e897ff473613571e27556596dae7d57a2994dc689",
+   "server_last_modified": "Tue, 01 Dec 2026 20:08:29 GMT",
+   "downloaded": "2026-12-06T22:37:07+00:00",
+   "checked": "2026-12-06T22:37:07+00:00",
+   "status": "cached"
+  },
+  "barrios": {
+   "path": "data/raw/barrios/barrios.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/barrios/barrios.geojson",
+   "bytes": 763670,
+   "sha256": "c24fabd01c61b889388f0a8cfd9ca4757c1f57583c0ffd1b4ed3b96d768bb655",
+   "server_last_modified": "Tue, 17 Nov 2026 12:12:00 GMT",
+   "downloaded": "2026-12-06T22:37:07+00:00",
+   "checked": "2026-12-06T22:37:07+00:00",
+   "status": "cached"
+  },
+  "census_radios_2010": {
+   "path": "data/raw/census_radios_2010/caba_radios_censales.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/caba_radios_censales.geojson",
+   "bytes": 6337981,
+   "sha256": "5e5082fffbefd22d082679d7927f46f77ee719dafff5961c5e1b14f6536e1990",
+   "server_last_modified": "Wed, 25 Aug 2021 15:48:14 GMT",
+   "downloaded": "2026-12-06T22:37:07+00:00",
+   "checked": "2026-12-06T22:37:07+00:00",
+   "status": "cached"
+  },
+  "arbolado_lineal": {
+   "path": "data/raw/arbolado_lineal/arbolado-publico-lineal-2017-2018.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2017-2018.csv",
+   "bytes": 60094612,
+   "sha256": "cff8e079f5a09402251a919f43bd5c21e125e8d3b105ef6f57499d4cf6ad4a37",
+   "server_last_modified": "Mon, 03 Feb 2020 15:38:25 GMT",
+   "downloaded": "2026-12-06T22:37:08+00:00",
+   "checked": "2026-12-06T22:37:08+00:00",
+   "status": "cached"
+  },
+  "espacios_verdes": {
+   "path": "data/raw/espacios_verdes/espacio_verde_publico.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.geojson",
+   "bytes": 18399297,
+   "sha256": "eb848cf853e6c6f65309fd78bd2688bae032ed88c074eb5a534aee91885eb728",
+   "server_last_modified": "Mon, 06 Jul 2026 18:43:12 GMT",
+   "downloaded": "2026-12-06T22:37:08+00:00",
+   "checked": "2026-12-06T22:37:08+00:00",
+   "status": "cached"
+  },
+  "cesac": {
+   "path": "data/raw/cesac/centros_salud_nivel_1_cesac.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.geojson",
+   "bytes": 31598,
+   "sha256": "c6e49f494de1bc2a4823e8d5cb262c0b3c488bd63396423a45a6b2d8f396b85c",
+   "server_last_modified": "Tue, 01 Dec 2026 14:16:31 GMT",
+   "downloaded": "2026-12-06T22:37:08+00:00",
+   "checked": "2026-12-06T22:37:08+00:00",
+   "status": "cached"
+  },
+  "hospitales": {
+   "path": "data/raw/hospitales/hospitales.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.geojson",
+   "bytes": 21466,
+   "sha256": "05fdafd359638808d671d8d1502ef281d36eb9dd0f7106a2079d032ba4a89ff9",
+   "server_last_modified": "Tue, 01 Dec 2026 19:34:46 GMT",
+   "downloaded": "2026-12-06T22:37:08+00:00",
+   "checked": "2026-12-06T22:37:08+00:00",
+   "status": "cached"
+  },
+  "escuelas": {
+   "path": "data/raw/escuelas/establecimientos_educativos.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/establecimientos_educativos.geojson",
+   "bytes": 1435104,
+   "sha256": "f2e84e99366fdf2c39f1548aaf80240157d94f31ad9822c88fe8920e11eb3bd7",
+   "server_last_modified": "Tue, 01 Dec 2026 19:31:00 GMT",
+   "downloaded": "2026-12-06T22:37:08+00:00",
+   "checked": "2026-12-06T22:37:08+00:00",
+   "status": "cached"
+  },
+  "centros_jubilados": {
+   "path": "data/raw/centros_jubilados/centros_de_jubilados.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.geojson",
+   "bytes": 215019,
+   "sha256": "d0e4f3020b013c9f932e70a96d55f91e89c73bf9ebed619836f9075976406a6a",
+   "server_last_modified": "Tue, 01 Dec 2026 13:40:17 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "centros_dia": {
+   "path": "data/raw/centros_dia/centros_de_dia_para_personas_mayores.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.csv",
+   "bytes": 6542,
+   "sha256": "b3fe5ddf9fe743e03a8b3179ef2f6ac7e5e43f3c154eea86ece3d2330b93cb02",
+   "server_last_modified": "Tue, 01 Dec 2026 18:49:08 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "cpi": {
+   "path": "data/raw/cpi/centros_de_primera_infancia.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.csv",
+   "bytes": 13463,
+   "sha256": "7d4ef52dd1ff063d0be8f6e00964b6066e8fd5370d9122921fe3a18b67687b6c",
+   "server_last_modified": "Tue, 01 Dec 2026 19:02:40 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "bibliotecas": {
+   "path": "data/raw/bibliotecas/bibliotecas.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.geojson",
+   "bytes": 28109,
+   "sha256": "2aa5468577a75af5a0765de3d7b96ea7f661f868865f46082a84c7b4add97b23",
+   "server_last_modified": "Tue, 01 Dec 2026 18:39:52 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "farmacias": {
+   "path": "data/raw/farmacias/farmacias.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/farmacias/farmacias.geojson",
+   "bytes": 524283,
+   "sha256": "50b0498164c1b5371870ce47f588059cc9cd1e7476e42de8ae571d3038ab2738",
+   "server_last_modified": "Tue, 01 Dec 2026 16:13:35 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "subte": {
+   "path": "data/raw/subte/estaciones_de_subte.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones_de_subte.geojson",
+   "bytes": 17133,
+   "sha256": "e392abf0d923e5ea7cebc1c463f9b7471f062ad22527fb628fe0f480d2f32cc3",
+   "server_last_modified": "Tue, 01 Dec 2026 15:44:02 GMT",
+   "downloaded": "2026-12-06T22:37:09+00:00",
+   "checked": "2026-12-06T22:37:09+00:00",
+   "status": "cached"
+  },
+  "colectivos": {
+   "path": "data/raw/colectivos/paradas-de-colectivo.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-paradas/paradas-de-colectivo.geojson",
+   "bytes": 3189120,
+   "sha256": "6b84434183160783ea78b11c82d73435a530ad923d222a1808180c6d4beccfc0",
+   "server_last_modified": "Fri, 04 Dec 2026 14:46:43 GMT",
+   "downloaded": "2026-12-06T22:37:10+00:00",
+   "checked": "2026-12-06T22:37:10+00:00",
+   "status": "cached"
+  },
+  "ferrocarril": {
+   "path": "data/raw/ferrocarril/estaciones_ferroviarias.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.geojson",
+   "bytes": 97153,
+   "sha256": "aaec67421815b952aa1a09bb55d3403f700b93da7965616c72575666a2bba4ca",
+   "server_last_modified": "Tue, 01 Dec 2026 15:57:23 GMT",
+   "downloaded": "2026-12-06T22:37:10+00:00",
+   "checked": "2026-12-06T22:37:10+00:00",
+   "status": "cached"
+  },
+  "techos_verdes": {
+   "path": "data/raw/techos_verdes/mapa-techos-verdes.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/mapa-techos-verdes/mapa-techos-verdes.geojson",
+   "bytes": 16176,
+   "sha256": "3ab1fe93999872aa2978877f505daf60bf5d407dcaadf9813bb760ed3ddcf5a9",
+   "server_last_modified": "Mon, 28 Aug 2023 20:09:27 GMT",
+   "downloaded": "2026-12-06T22:37:10+00:00",
+   "checked": "2026-12-06T22:37:10+00:00",
+   "status": "cached"
+  },
+  "temp_historica": {
+   "path": "data/raw/temp_historica/historico_temperaturas.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/registro-temperatura-ciudad/historico_temperaturas.csv",
+   "bytes": 9676,
+   "sha256": "136628774495f883113f966b87f16dbc217f5fb7518f4ffef4ae131549f805b9",
+   "server_last_modified": "Tue, 01 Dec 2026 13:56:03 GMT",
+   "downloaded": "2026-12-06T22:37:10+00:00",
+   "checked": "2026-12-06T22:37:10+00:00",
+   "status": "cached"
+  },
+  "arbolado_espacios_verdes": {
+   "path": "data/raw/arbolado_espacios_verdes/arbolado-en-espacios-verdes.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/arbolado-espacios-verdes/arbolado-en-espacios-verdes.csv",
+   "bytes": 13812183,
+   "sha256": "9fbf8267b8620635d1838a29ddc717cc046c223f33029870142d466839d2929a",
+   "server_last_modified": "Tue, 18 Dec 2018 16:54:28 GMT",
+   "downloaded": "2026-12-07T03:40:24+00:00",
+   "checked": "2026-12-07T03:40:24+00:00",
+   "status": "downloaded"
+  },
+  "usos_suelo_2022": {
+   "path": "data/raw/usos_suelo_2022/relevamiento-usos-del-suelo-2022-2024-zip.zip",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/relevamiento-usos-suelo/relevamiento-usos-del-suelo-2022-2024-zip.zip",
+   "bytes": 87748078,
+   "sha256": "49265d88f49f428a3f4f13b865cd9e2b888d30b9374ad8b91246f95714ad158b",
+   "server_last_modified": "Tue, 28 Oct 2025 17:15:38 GMT",
+   "downloaded": "2026-12-07T03:41:00+00:00",
+   "checked": "2026-12-07T03:41:00+00:00",
+   "status": "downloaded",
+   "extracted_to": "data/raw/usos_suelo_2022/unzipped"
+  },
+  "ivc_conjuntos": {
+   "path": "data/raw/ivc_conjuntos/conjuntos-urbanos-ivc.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/instituto-de-vivienda/conjuntos-urbanos-cooperativas-ivc/conjuntos-urbanos-ivc.geojson",
+   "bytes": 934515,
+   "sha256": "b67c2ffcd080dbd5fa1fb964a70817742993a647e724a1046ff56cd86c30c5d7",
+   "server_last_modified": "Wed, 27 Nov 2019 17:17:42 GMT",
+   "downloaded": "2026-12-07T03:40:35+00:00",
+   "checked": "2026-12-07T03:40:35+00:00",
+   "status": "downloaded"
+  },
+  "rampas": {
+   "path": "data/raw/rampas/rampas-de-accesibilidad-relevamiento-2016.csv",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/rampas-accesibilidad/rampas-de-accesibilidad-relevamiento-2016.csv",
+   "bytes": 380617,
+   "sha256": "c076d6e8da6d5cf3360a3d14af8c0f024bdde73f046a6466799cc2540055fe93",
+   "server_last_modified": "Tue, 18 Dec 2018 17:20:55 GMT",
+   "downloaded": "2026-12-07T03:40:35+00:00",
+   "checked": "2026-12-07T03:40:35+00:00",
+   "status": "downloaded"
+  },
+  "prioridad_peatonal": {
+   "path": "data/raw/prioridad_peatonal/areas_de_prioridad_peatonal.geojson",
+   "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/area-prioridad-peatonal/areas_de_prioridad_peatonal.geojson",
+   "bytes": 381,
+   "sha256": "0a967e4052c65c0262c0dc571f7450364621671d62e90b4d2164639520d68417",
+   "server_last_modified": "Mon, 31 May 2021 13:11:06 GMT",
+   "downloaded": "2026-12-07T03:40:35+00:00",
+   "checked": "2026-12-07T03:40:35+00:00",
+   "status": "downloaded"
+  }
+ },
+ "discovery": {
+  "tejido": {
+   "checked": "2026-12-06T22:36:38+00:00",
+   "title": "Tejido Urbano",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-11-25T18:58:56.024080",
+   "update_frequency": "historico",
+   "resources": [
+    {
+     "name": "Tejido (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+     "last_modified": "2020-12-22T00:00:00"
+    },
+    {
+     "name": "Tejido (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.csv",
+     "last_modified": "2021-05-10T00:00:00"
+    },
+    {
+     "name": "Tejido (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.geojson",
+     "last_modified": "2021-05-10T00:00:00"
+    },
+    {
+     "name": "Tejido (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.xlsx",
+     "last_modified": "2021-05-10T00:00:00"
+    }
+   ]
+  },
+  "nht2017": {
+   "checked": "2026-12-06T22:37:06+00:00",
+   "title": "Barrios Populares",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:39.099990",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Barrios Populares - Polígono (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.zip",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.geojson",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.csv",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Tejido urbanos de los Barrios Populares (ZIP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/NHT_2017.zip",
+     "last_modified": "2020-12-22T00:00:00"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.csv",
+     "last_modified": "2026-12-02T17:39:33.467203"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.xlsx",
+     "last_modified": "2026-12-02T17:39:36.491285"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.geojson",
+     "last_modified": "2026-12-02T17:39:35.084055"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.zip",
+     "last_modified": "2026-12-02T17:39:38.413601"
+    },
+    {
+     "name": "Barrios Populares - Polígono (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.xlsx",
+     "last_modified": "2026-12-01T12:50:45.980844"
+    }
+   ]
+  },
+  "barrios_populares": {
+   "checked": "2026-12-06T22:37:07+00:00",
+   "title": "Barrios Populares",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:39.099990",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Barrios Populares - Polígono (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.zip",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.geojson",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.csv",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Tejido urbanos de los Barrios Populares (ZIP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/NHT_2017.zip",
+     "last_modified": "2020-12-22T00:00:00"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.csv",
+     "last_modified": "2026-12-02T17:39:33.467203"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.xlsx",
+     "last_modified": "2026-12-02T17:39:36.491285"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.geojson",
+     "last_modified": "2026-12-02T17:39:35.084055"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.zip",
+     "last_modified": "2026-12-02T17:39:38.413601"
+    },
+    {
+     "name": "Barrios Populares - Polígono (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.xlsx",
+     "last_modified": "2026-12-01T12:50:45.980844"
+    }
+   ]
+  },
+  "barrios_populares_manzanas": {
+   "checked": "2026-12-06T22:37:07+00:00",
+   "title": "Barrios Populares",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:39.099990",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Barrios Populares - Polígono (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.zip",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.geojson",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Barrios populares - Polígono (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.csv",
+     "last_modified": "2020-07-17T00:00:00"
+    },
+    {
+     "name": "Tejido urbanos de los Barrios Populares (ZIP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/NHT_2017.zip",
+     "last_modified": "2020-12-22T00:00:00"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.csv",
+     "last_modified": "2026-12-02T17:39:33.467203"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.xlsx",
+     "last_modified": "2026-12-02T17:39:36.491285"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.geojson",
+     "last_modified": "2026-12-02T17:39:35.084055"
+    },
+    {
+     "name": "Barrios Populares - Manzanas (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_manzanas.zip",
+     "last_modified": "2026-12-02T17:39:38.413601"
+    },
+    {
+     "name": "Barrios Populares - Polígono (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/barrios-populares/barrios_populares_poligono.xlsx",
+     "last_modified": "2026-12-01T12:50:45.980844"
+    }
+   ]
+  },
+  "barrios": {
+   "checked": "2026-12-06T22:37:07+00:00",
+   "title": "Barrios",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-11-25T18:52:32.164816",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Barrios (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/barrios/barrios.zip",
+     "last_modified": "2022-06-22T00:00:00"
+    },
+    {
+     "name": "Barrios (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/barrios/barrios.xlsx",
+     "last_modified": "2026-11-17T12:13:07.088627"
+    },
+    {
+     "name": "Barrios (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/barrios/barrios.geojson",
+     "last_modified": "2019-07-25T13:00:13.860746"
+    },
+    {
+     "name": "Barrios (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/barrios/barrios.csv",
+     "last_modified": "2026-11-17T12:13:05.347097"
+    },
+    {
+     "name": "Barrios por Comuna (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/barrios/barrios_comunas_p_Ciencia_de_Datos_y_PP.csv",
+     "last_modified": "2019-04-24T10:42:12.307419"
+    },
+    {
+     "name": "Barrios por Comuna (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/barrios/barrios_comunas_p_Ciencia_de_Datos_y_PP.xlsx",
+     "last_modified": "2019-04-24T10:42:12.307419"
+    },
+    {
+     "name": "Población por barrio (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/barrios/caba_pob_barrios_2010.csv",
+     "last_modified": "2025-05-15T18:24:54.133641"
+    },
+    {
+     "name": "Población por barrio (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/barrios/caba_pob_barrios_2010.xlsx",
+     "last_modified": "2024-09-14T00:10:24.163901"
+    }
+   ]
+  },
+  "census_radios_2010": {
+   "checked": "2026-12-06T22:37:07+00:00",
+   "title": "Información Censal por Radio",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-09-30T14:14:33.477333",
+   "update_frequency": "historico",
+   "resources": [
+    {
+     "name": "Información Censal por Radio 2010 (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2010.csv",
+     "last_modified": "2025-07-31T13:18:02.829772"
+    },
+    {
+     "name": "Información Censal por Radio 2010 (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2010.xlsx",
+     "last_modified": "2024-09-12T20:02:04.281470"
+    },
+    {
+     "name": "Información Censal por Radio 2010 (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2010.zip",
+     "last_modified": "2019-09-13T14:28:52.130906"
+    },
+    {
+     "name": "Informe censal por Radio (GeoJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/caba_radios_censales.geojson",
+     "last_modified": "2019-09-13T14:27:52.588816"
+    },
+    {
+     "name": "Información Censal por Radio 2001 (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2001.csv",
+     "last_modified": "2025-07-31T13:19:05.202468"
+    },
+    {
+     "name": "Información Censal por Radio 2001 (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2001.xlsx",
+     "last_modified": "2024-09-12T20:03:33.329078"
+    },
+    {
+     "name": "Información Censal por Radio 2001 (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/informacion-censal-por-radio/informacion-censal-por-radio-2001.zip",
+     "last_modified": "2019-09-13T14:30:04.258465"
+    }
+   ]
+  },
+  "arbolado_lineal": {
+   "checked": "2026-12-06T22:37:07+00:00",
+   "title": "Arbolado público lineal",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-11-25T18:56:02.717243",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Arbolado Público Lineal 2017-2018 (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2017-2018.csv",
+     "last_modified": "2025-04-03T19:50:45.182581"
+    },
+    {
+     "name": "Arbolado Público Lineal 2017-2018 (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2017-2018.xlsx",
+     "last_modified": "2024-09-12T12:15:01.667035"
+    },
+    {
+     "name": "Arbolado Público Lineal 2017-2018 (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2017-2018.zip",
+     "last_modified": "2026-06-18T13:52:36.511707"
+    },
+    {
+     "name": "Arbolado Público Lineal 2017-2018 (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2017-2018.geojson",
+     "last_modified": "2026-06-18T13:52:39.027518"
+    },
+    {
+     "name": "Arbolado Público Lineal 2011 (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-2011.csv",
+     "last_modified": "2019-04-23T16:52:05.755610"
+    },
+    {
+     "name": "Arbolado Público Lineal 2011 (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal-zip-2011.zip",
+     "last_modified": "2019-04-23T16:52:15.794886"
+    },
+    {
+     "name": "Arbolado Público Lineal 2011 (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/arbolado-publico-lineal/arbolado-publico-lineal.xlsx",
+     "last_modified": "2019-04-23T16:52:05.755610"
+    }
+   ]
+  },
+  "espacios_verdes": {
+   "checked": "2026-12-06T22:37:08+00:00",
+   "title": "Espacios Verdes",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-11-25T18:56:04.222298",
+   "update_frequency": "R/P6M",
+   "resources": [
+    {
+     "name": "Espacios Verdes Públicos (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.zip",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Espacios Verdes Públicos (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.xlsx",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Espacios Verdes Públicos (GEOJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.geojson",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Espacios Verdes Públicos",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.csv",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Espacio Verde Privado (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_privado.zip",
+     "last_modified": "2026-06-23T16:33:17.535268"
+    },
+    {
+     "name": "Espacio Verde Privado (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_privado.xlsx",
+     "last_modified": "2026-06-23T16:33:19.522758"
+    },
+    {
+     "name": "Espacios Verdes Privados (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_privado.geojson",
+     "last_modified": "2019-12-04T14:12:54.809702"
+    },
+    {
+     "name": "Espacio Verde Privado (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_privado.csv",
+     "last_modified": "2026-06-23T16:33:25.024275"
+    },
+    {
+     "name": "Espacio Verde Catastrales Histórico (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-catastrales-historico.xlsx",
+     "last_modified": "2026-06-23T16:33:28.172315"
+    },
+    {
+     "name": "Espacio Verde Catastrales Histórico",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-catastrales-historico.csv",
+     "last_modified": "2026-06-23T16:33:30.235087"
+    },
+    {
+     "name": "Espacios Verdes Catastrales",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacios-verdes-catastrales.csv",
+     "last_modified": "2026-06-23T16:33:33.365333"
+    },
+    {
+     "name": "Espacio Verde Privados Histórico (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-privados-historico.xlsx",
+     "last_modified": "2026-06-23T16:33:36.380376"
+    },
+    {
+     "name": "Espacio Verde Privados Histórico",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-privados-historico.csv",
+     "last_modified": "2026-06-23T16:33:38.830523"
+    },
+    {
+     "name": "Espacio Verde Público Histórico (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-publico-historico.xlsx",
+     "last_modified": "2026-06-22T13:06:12.334440"
+    },
+    {
+     "name": "Espacio Verde Público Histórico",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio-verde-publico-historico.csv",
+     "last_modified": "2026-06-22T13:06:15.597460"
+    },
+    {
+     "name": "Espacios Verdes Catastrales (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacios-verdes-catastrales.geojson",
+     "last_modified": "2019-12-04T14:12:54.809702"
+    },
+    {
+     "name": "Espacios Verdes Catastrales (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacios-verdes-catastrales.zip",
+     "last_modified": "2026-06-23T16:33:44.392565"
+    },
+    {
+     "name": "Espacios Verdes Catastrales (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacios-verdes-catastrales.xlsx",
+     "last_modified": "2026-06-23T16:33:47.182909"
+    }
+   ]
+  },
+  "cesac": {
+   "checked": "2026-12-06T22:37:08+00:00",
+   "title": "Centros de Salud y Acción Comunitaria (CESAC)",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:41:14.493142",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Centros de Salud y Acción Comunitaria (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.csv",
+     "last_modified": "2020-09-04T00:00:00"
+    },
+    {
+     "name": "Centros de Salud y Acción Comunitaria (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.zip",
+     "last_modified": "2020-09-04T00:00:00"
+    },
+    {
+     "name": "Centros de Salud y Acción Comunitaria (GeoJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.geojson",
+     "last_modified": "2020-09-04T00:00:00"
+    },
+    {
+     "name": "Centros de Salud y Acción Comunitaria (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.xlsx",
+     "last_modified": "2026-12-02T17:41:12.761840"
+    }
+   ]
+  },
+  "hospitales": {
+   "checked": "2026-12-06T22:37:08+00:00",
+   "title": "Hospitales",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:41:26.473226",
+   "update_frequency": "R/P2Y",
+   "resources": [
+    {
+     "name": "Hospitales (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.geojson",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Hospitales (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.csv",
+     "last_modified": "2022-07-12T00:00:00"
+    },
+    {
+     "name": "Hospitales (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.xlsx",
+     "last_modified": "2025-01-29T00:00:00"
+    },
+    {
+     "name": "Hospitales (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.zip",
+     "last_modified": "2025-05-15T00:00:00"
+    }
+   ]
+  },
+  "escuelas": {
+   "checked": "2026-12-06T22:37:08+00:00",
+   "title": "Establecimientos Educativos",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:40:15.735611",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Establecimientos Educativos (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/establecimientos_educativos.xlsx",
+     "last_modified": "2024-07-12T00:00:00"
+    },
+    {
+     "name": "Establecimientos Educativos (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/establecimientos_educativos.csv",
+     "last_modified": "2020-11-09T00:00:00"
+    },
+    {
+     "name": "Escuelas Verdes (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/escuelas-verdes.csv",
+     "last_modified": "2025-05-15T17:19:25.653212"
+    },
+    {
+     "name": "Establecimientos Educativos (GEOJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/establecimientos_educativos.geojson",
+     "last_modified": "2020-11-09T00:00:00"
+    },
+    {
+     "name": "Establecimientos Educativos (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/establecimientos_educativos.zip",
+     "last_modified": "2020-11-09T00:00:00"
+    },
+    {
+     "name": "Escuelas Verdes (GEOJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/escuelas-verdes-wgs84.geojson",
+     "last_modified": "2026-06-18T14:55:58.540563"
+    },
+    {
+     "name": "Escuelas Verdes (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/escuelas-verdes.zip",
+     "last_modified": "2026-06-18T14:56:01.836237"
+    },
+    {
+     "name": "Padrón de Establecimientos Educativos (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/padron-establecimientos.xlsx",
+     "last_modified": "2025-08-08T16:34:19.012375"
+    },
+    {
+     "name": "Padrón de Establecimientos Educativos (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/padron-establecimientos.csv",
+     "last_modified": "2025-08-08T16:33:14.283126"
+    }
+   ]
+  },
+  "centros_jubilados": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Centros de Jubilados",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-01T13:52:48.663414",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Centros de Jubilados (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.csv",
+     "last_modified": "2026-12-01T13:52:45.820972"
+    },
+    {
+     "name": "Centros de Jubilados (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.xlsx",
+     "last_modified": "2026-12-01T13:52:47.621495"
+    },
+    {
+     "name": "Centros de Jubilados (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.zip",
+     "last_modified": "2026-12-01T13:52:48.383855"
+    },
+    {
+     "name": "Centros de Jubilados (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.geojson",
+     "last_modified": "2026-12-01T13:52:46.786398"
+    }
+   ]
+  },
+  "centros_dia": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Centros de Día",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:44.103855",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Centros de Día (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.csv",
+     "last_modified": "2026-12-02T17:39:39.736949"
+    },
+    {
+     "name": "Centros de Día (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.zip",
+     "last_modified": "2019-09-13T14:47:58.307812"
+    },
+    {
+     "name": "Centros de día",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.geojson",
+     "last_modified": "2019-09-13T14:48:44.795222"
+    },
+    {
+     "name": "Centros de Día (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.xlsx",
+     "last_modified": "2026-12-02T17:39:42.749341"
+    }
+   ]
+  },
+  "cpi": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Centros de Primera Infancia.",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:54.223453",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Centros de Primera Infancia (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.csv",
+     "last_modified": "2026-12-02T17:39:48.528198"
+    },
+    {
+     "name": "Centros de Primera Infancia (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.zip",
+     "last_modified": "2026-12-02T17:39:53.639011"
+    },
+    {
+     "name": "Centros de Primera Infancia (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.xlsx",
+     "last_modified": "2026-12-02T17:39:52.093916"
+    },
+    {
+     "name": "Centros de Primera Infancia (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.geojson",
+     "last_modified": "2021-04-09T00:00:00"
+    }
+   ]
+  },
+  "bibliotecas": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Bibliotecas.",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:39:32.679817",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Bibliotecas (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.csv",
+     "last_modified": "2025-03-20T00:00:00"
+    },
+    {
+     "name": "Bibliotecas (ZIP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.zip",
+     "last_modified": "2025-03-20T00:00:00"
+    },
+    {
+     "name": "Bibliotecas (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.xlsx",
+     "last_modified": "2025-03-20T00:00:00"
+    },
+    {
+     "name": "Bibliotecas (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.geojson",
+     "last_modified": "2025-03-20T00:00:00"
+    }
+   ]
+  },
+  "farmacias": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Farmacias",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:41:20.703332",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Farmacias (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/farmacias/farmacias.csv",
+     "last_modified": "2026-12-02T17:41:15.454246"
+    },
+    {
+     "name": "Farmacias (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/farmacias/farmacias.zip",
+     "last_modified": "2026-12-02T17:41:20.036796"
+    },
+    {
+     "name": "Farmacias (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/farmacias/farmacias.xlsx",
+     "last_modified": "2026-12-02T17:41:18.724604"
+    },
+    {
+     "name": "Farmacias (GEOJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/farmacias/farmacias.geojson",
+     "last_modified": "2026-12-02T17:41:16.472752"
+    }
+   ]
+  },
+  "subte": {
+   "checked": "2026-12-06T22:37:09+00:00",
+   "title": "Subte: Estaciones.",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:41:54.222258",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Total de pasajeros de cada línea de subte por año. Desde junio 2013.",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/viajes_anual.csv",
+     "last_modified": "2020-09-07T00:00:00"
+    },
+    {
+     "name": "Total de pasajeros de cada línea de subte por año. Desde junio 2013. (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/viajes_anual.xlsx",
+     "last_modified": "2020-09-07T00:00:00"
+    },
+    {
+     "name": "Estaciones de Subte",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones_de_subte.csv",
+     "last_modified": "2022-11-15T16:30:05.292424"
+    },
+    {
+     "name": "Estaciones de Subte (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones_de_subte.xlsx",
+     "last_modified": "2022-11-15T16:30:05.292424"
+    },
+    {
+     "name": "Estaciones de Subte (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones_de_subte.zip",
+     "last_modified": "2022-11-15T16:30:05.292424"
+    },
+    {
+     "name": "Estaciones de Subte (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones_de_subte.geojson",
+     "last_modified": "2022-11-15T16:30:05.292424"
+    },
+    {
+     "name": "Estaciones Accesibles",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones-accesibles.csv",
+     "last_modified": "2026-06-23T19:16:33.184901"
+    },
+    {
+     "name": "Estaciones Accesibles (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones-accesibles.xlsx",
+     "last_modified": "2026-06-23T19:16:36.656616"
+    },
+    {
+     "name": "Estaciones Accesibles (ZIP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/estaciones-accesibles.zip",
+     "last_modified": "2026-06-23T19:16:39.990981"
+    },
+    {
+     "name": "Líneas de Subte (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/red_subte.csv",
+     "last_modified": "2026-12-02T17:41:48.257493"
+    },
+    {
+     "name": "Líneas de Subte (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/red_subte.xlsx",
+     "last_modified": "2026-12-02T17:41:52.032305"
+    },
+    {
+     "name": "Líneas de Subte (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/red_subte.zip",
+     "last_modified": "2026-12-02T17:41:53.636059"
+    },
+    {
+     "name": "Líneas de Subte (GeoJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/red_subte.geojson",
+     "last_modified": "2019-07-19T10:11:47.401326"
+    },
+    {
+     "name": "Obras de Arte",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/obras-de-arte.csv",
+     "last_modified": "2026-06-23T19:16:42.686767"
+    },
+    {
+     "name": "Obras de Arte (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/obras-de-arte.xlsx",
+     "last_modified": "2026-06-23T19:16:45.109667"
+    },
+    {
+     "name": "Acuerdo Operativo de Mantenimiento (PDF)",
+     "format": "PDF",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/subte-estaciones/acuerdo-operativo-de-mantenimiento-pdf.pdf",
+     "last_modified": "2026-06-23T19:16:47.075431"
+    }
+   ]
+  },
+  "colectivos": {
+   "checked": "2026-12-06T22:37:10+00:00",
+   "title": "Colectivos: paradas",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-04T14:49:07.711378",
+   "update_frequency": "R/P6M",
+   "resources": [
+    {
+     "name": "Paradas de Colectivo (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-paradas/paradas-de-colectivo.xlsx",
+     "last_modified": "2019-08-08T11:30:09.089478"
+    },
+    {
+     "name": "Paradas de Colectivo (GeoJSON)",
+     "format": "JSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-paradas/paradas-de-colectivo.geojson",
+     "last_modified": "2019-08-08T11:32:37.809665"
+    },
+    {
+     "name": "Paradas de Colectivo (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-paradas/paradas-de-colectivo.csv",
+     "last_modified": "2019-08-08T11:30:09.089478"
+    },
+    {
+     "name": "Paradas de Colectivo (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-paradas/paradas-de-colectivo.zip",
+     "last_modified": "2019-08-08T11:30:49.267753"
+    }
+   ]
+  },
+  "ferrocarril": {
+   "checked": "2026-12-06T22:37:10+00:00",
+   "title": "Estaciones de Ferrocarril.",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-02T17:42:10.757432",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Estaciones de Ferrocarril (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.csv",
+     "last_modified": "2019-09-16T14:43:47.238268"
+    },
+    {
+     "name": "Estaciones de Ferrocarril (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.zip",
+     "last_modified": "2026-12-02T17:42:10.221259"
+    },
+    {
+     "name": "Red de Ferrocarril",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/red-de-ferrocarril.csv",
+     "last_modified": "2019-09-16T16:13:06.951812"
+    },
+    {
+     "name": "Red de Ferrocarril (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/red-de-ferrocarril.zip",
+     "last_modified": "2019-09-16T16:38:06.124813"
+    },
+    {
+     "name": "Estaciones de Ferrocarril (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.geojson",
+     "last_modified": "2019-09-17T12:15:11.318420"
+    },
+    {
+     "name": "Red de Ferrocarril (GeoJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/red-de-ferrocarril.geojson",
+     "last_modified": "2019-09-17T12:14:36.527924"
+    },
+    {
+     "name": "Red de Ferrocarril (KML)",
+     "format": "KML",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/red-de-ferrocarril.kml",
+     "last_modified": "2019-09-16T16:58:37.531274"
+    },
+    {
+     "name": "Estaciones de Ferrocarril (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.xlsx",
+     "last_modified": "2019-09-16T14:43:47.238268"
+    },
+    {
+     "name": "Red de Ferrocarril (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/red-de-ferrocarril.xlsx",
+     "last_modified": "2019-09-16T16:13:06.951812"
+    }
+   ]
+  },
+  "techos_verdes": {
+   "checked": "2026-12-06T22:37:10+00:00",
+   "title": "Mapa de Techos Verdes.",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-11-25T19:01:43.219888",
+   "update_frequency": "R/P1Y",
+   "resources": [
+    {
+     "name": "Mapa de Techos Verdes",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/mapa-techos-verdes/mapa-techos-verdes.csv",
+     "last_modified": "2019-02-12T11:32:17.448544"
+    },
+    {
+     "name": "Mapa de Techos Verdes (SHP)",
+     "format": "ZIP",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/mapa-techos-verdes/mapa-techos-verdes.zip",
+     "last_modified": "2019-02-12T11:33:08.951199"
+    },
+    {
+     "name": "Mapa de Techos Verdes (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/mapa-techos-verdes/mapa-techos-verdes.xlsx",
+     "last_modified": "2019-02-12T11:32:17.448544"
+    },
+    {
+     "name": "Mapa de Techos Verdes (GEOJSON)",
+     "format": "GeoJSON",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/mapa-techos-verdes/mapa-techos-verdes.geojson",
+     "last_modified": "2021-01-21T00:00:00"
+    }
+   ]
+  },
+  "temp_historica": {
+   "checked": "2026-12-06T22:37:10+00:00",
+   "title": "Registro de temperatura",
+   "license": "CC-BY-2.5-AR",
+   "metadata_modified": "2026-12-01T13:56:12.002050",
+   "update_frequency": "R/P3M",
+   "resources": [
+    {
+     "name": "Registro histórico de temperatura en la Ciudad. Desde 1991 (CSV)",
+     "format": "CSV",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/registro-temperatura-ciudad/historico_temperaturas.csv",
+     "last_modified": "2020-09-24T00:00:00"
+    },
+    {
+     "name": "Registro histórico de temperatura en la Ciudad. Desde 1991 (XLSX)",
+     "format": "XLSX",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/registro-temperatura-ciudad/historico_temperaturas.xlsx",
+     "last_modified": "2020-09-24T00:00:00"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-07T03:41:01+00:00"
+}

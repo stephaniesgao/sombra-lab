@@ -1,0 +1,11 @@
+{
+  "_about": "Pilot neighbourhood configuration. Change 'barrio_popular' to any 'nombre' in barrios_populares_poligono.geojson, update the bboxes, then rerun osm_overpass.py --force and process.py.",
+  "id": "barrio-20",
+  "barrio_popular": "Barrio 20",
+  "label": { "es": "Barrio 20 (Villa Lugano, Comuna 8)", "en": "Barrio 20 (Villa Lugano, Comuna 8)" },
+  "analysis_bbox": [-34.692, -58.486, -34.659, -58.447],
+  "detail_buffer_m": 700,
+  "partner_bbox": [-34.700, -58.500, -34.650, -58.430],
+  "cell_size_m": 25,
+  "shadow_cell_m": 2
+}

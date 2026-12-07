@@ -1,0 +1,30 @@
+export type Lang = 'es' | 'en';
+const D = {
+  explore: ['Explorar', 'Explore'], heat: ['Laboratorio de calor', 'Heat Lab'], vuln: ['Vulnerabilidad', 'Vulnerability'], access: ['Accesibilidad', 'Accessibility'],
+  partners: ['Alianzas', 'Partnerships'], sim: ['Simulador', 'Intervention Simulator'], catalogue: ['Catálogo de datos', 'Data Catalogue'],
+  tagline: ['Planifique sombra, acceso y contacto', 'Plan shade, walking access & outreach'],
+  search: ['Buscar barrio, refugio, institución…', 'Search neighbourhood, refuge, institution…'],
+  pilot: ['Piloto', 'Pilot'], goPilot: ['Ir al área', 'Go to area'], city: ['Ciudad', 'City'], view2d: ['2D', '2D'], view3d: ['3D', '3D'], reset: ['Restablecer cámara', 'Reset camera'],
+  screenshot: ['Captura', 'Screenshot'], layers: ['Capas del mapa', 'Map layers'], source: ['Fuente', 'Source'], date: ['Fecha', 'Date'], time: ['Hora', 'Time'],
+  loading: ['Cargando datos procesados…', 'Loading processed data…'], loadingPilot: ['Construyendo modelo del área…', 'Building area model…'],
+  observed: ['observado', 'observed'], historical: ['histórico', 'historical'], modelled: ['modelado', 'modelled'], hypothetical: ['hipotético', 'hypothetical'],
+  missing: ['faltante', 'missing'], unverified: ['sin verificar', 'unverified'], remote: ['satelital', 'remote sensing'], excluded: ['excluido', 'excluded'],
+  close: ['Cerrar', 'Close'], unknown: ['desconocido', 'unknown'], minutes: ['min', 'min'], people: ['personas', 'people'],
+  play: ['Reproducir día', 'Play day'], pause: ['Pausa', 'Pause'], sunAlt: ['Altura solar', 'Sun altitude'], sunAz: ['Azimut', 'Azimuth'],
+  sunrise: ['Amanecer', 'Sunrise'], sunset: ['Atardecer', 'Sunset'], shadows: ['Sombras (instante)', 'Shadows (instant)'], cumulative: ['Horas de sol directo (día)', 'Direct-sun hours (day)'],
+  compute: ['Calcular', 'Compute'], compare: ['Comparar con fecha', 'Compare with date'], transmissivity: ['Sol que atraviesa las hojas', 'Sunlight passing through leaves'],
+  shadedShare: ['Suelo al aire libre en sombra (área de estudio)', 'Outdoor ground in shade (study area)'],
+  walkSpeed: ['Velocidad de caminata', 'Walking speed'], resource: ['Recurso', 'Resource'], cooling: ['Refugio climático', 'Cooling refuge'], hydration: ['Hidratación', 'Hydration'],
+  health: ['Salud (CeSAC/hospital)', 'Healthcare (CeSAC/hospital)'], green: ['Espacio verde', 'Green space'], availability: ['Disponibilidad', 'Availability'],
+  allListed: ['Todos los listados', 'All listed'], openOrUnknown: ['Abiertos u horario desconocido', 'Open or unknown hours'], statedOpen: ['Solo abiertos según horario declarado', 'Only open per stated hours'],
+  routeHint: ['Clic en el mapa: origen y luego destino', 'Click map: origin, then destination'], clearRoute: ['Borrar ruta', 'Clear route'],
+  shortest: ['Más corta', 'Shortest'], shaded: ['Más sombreada', 'Most shaded'], balanced: ['Equilibrada', 'Balanced'],
+  inSun: ['al sol', 'in sun'], inShade: ['a la sombra', 'in shade'], unknownExp: ['exposición desconocida', 'unknown exposure'],
+  audience: ['Público objetivo', 'Target audience'], area: ['Área', 'Area'], campaignType: ['Tipo de campaña', 'Campaign type'], generate: ['Generar brief', 'Generate brief'],
+  download: ['Descargar', 'Download'], run: ['Ejecutar', 'Run'], maxPartners: ['Máx. socios', 'Max partners'], maxWalk: ['Caminata máx. (min)', 'Max walk (min)'],
+  vulnWeight: ['Peso de vulnerabilidad (NBI)', 'Vulnerability weight (NBI)'], categories: ['Categorías', 'Categories'], outreach: ['Estado de contacto', 'Outreach status'],
+  undo: ['Deshacer', 'Undo'], redo: ['Rehacer', 'Redo'], save: ['Guardar escenario', 'Save scenario'], baseline: ['Línea base', 'Baseline'], scenario: ['Escenario', 'Scenario'],
+  addTool: ['Herramienta', 'Tool'], clickToAdd: ['Clic en el mapa para agregar', 'Click the map to add'],
+};
+export type Key = keyof typeof D;
+export const tr = (lang: Lang) => (k: Key) => D[k][lang === 'es' ? 0 : 1];
